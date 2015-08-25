@@ -57,7 +57,8 @@ Cell  | Cell  | Cell
 
 # Math  
  
-$\[P(E)~~=~~{n \choose k}~~p^k~~(1-p)^{n-k} \]$
+$\[P(E)~~=~~{n \choose k}~~p^k~~(1-p)^{n-k} \]$  
+Work only with Ascii code: &#x2207;&sup2; = &phi;
 
 # Code
 ```vb
