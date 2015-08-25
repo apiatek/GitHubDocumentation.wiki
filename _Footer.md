@@ -1,1 +1,1 @@
-[[http://www.e-grudziadz.pl/images/com_adsmanager/ads/zatrudnie-programiste-od-zaraz_179_1.jpg|width=700px]]
+[[http://www.e-grudziadz.pl/images/com_adsmanager/ads/zatrudnie-programiste-od-zaraz_179_1.jpg |frame|width=700px|align=center]]
