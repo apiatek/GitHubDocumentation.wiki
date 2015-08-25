@@ -24,9 +24,13 @@ unusual: [this `is a link` with code](https://github.com/apiatek/GitHubDocumenta
 <div> some text </div>
 <span style="color:orange;">Word up</span> 
 
-# Text_style
-Styles can be mixed  
-Толпой --- a Russian word.  
+# Text_style 
+
+Here's a footnote [^1]
+
+[^1]: "Styles can be mixed"  
+
+Толпой \-- a Russian word.  
 **text**  
 _text_ *text*  
 ~~text~~  
@@ -44,9 +48,9 @@ Cell  | Cell  | Cell
 Cell  | Cell  | Cell
 Cell  | Cell  | Cell
 
-# Math
-$-m \pm \sqrt{a^2 - b^2} \ over 2a$  
-$y = x^2 \hbox{ when $x > 2$}$  
+# Math  
+ 
+$\[P(E)   = {n \choose k} p^k (1-p)^{ n-k} \]$
 
 # Code
 ```vb
