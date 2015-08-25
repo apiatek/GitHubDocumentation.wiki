@@ -1,4 +1,4 @@
-# Edit something
+# ![](http://www.picturagraphics.com/images/51378/Green_Header_990px.jpg) Edit something
 
 These is a page about edition something in the Application.  
 
