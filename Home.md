@@ -53,7 +53,7 @@ Content Cell  | Content Cell
 
 ```c#
   // it is a code in c#
-  public boolean foo()
+  public bool foo()
   {
     return true;
   }
