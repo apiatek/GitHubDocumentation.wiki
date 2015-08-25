@@ -1,8 +1,8 @@
 ## Welcome to the GitHubDocumentation wiki!
 
 [Links](#links)  
-[HTML](##html)  
-[Text style](#text)  
+[HTML](#html)  
+[Text_style](#text_style)  
 [Table](#table)  
 [Code](#code)  
 [List](#List)  
@@ -23,9 +23,9 @@ unusual: [this `is a link` with code](https://github.com/apiatek/GitHubDocumenta
 <div> some text </div>
 <span style="color:orange;">Word up</span> 
 
-# Text
+# Text_style
 Styles can be mixed  
-Толпой is a Russian word. 
+Толпой --- a Russian word.  
 **text**  
 _text_ *text*  
 ~~text~~  
@@ -35,12 +35,13 @@ it``s` text
 > Text in block
  
 # Table
-First Header  | Second Header
-------------- | -------------
-Content Cell  | Content Cell
-Content Cell  | Content Cell
-Content Cell  | Content Cell
-Content Cell  | Content Cell
+<!-- define align by ':' -->
+First Header  | Second Header | 3-rd Header
+:------------- | -------------: | :-------------:
+Cell  | Cell  | Cell
+Cell  | Cell  | Cell
+Cell  | Cell  | Cell
+Cell  | Cell  | Cell
 
 # Code
 
@@ -51,13 +52,13 @@ Content Cell  | Content Cell
   end function
 ```
 
-```c#
+~~~~{.c# #example-1}
   // it is a code in c#
   public bool foo()
   {
     return true;
   }
-```
+~~~~
 
 # List
 - list * - +
