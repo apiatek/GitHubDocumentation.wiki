@@ -42,8 +42,9 @@ it``s` text
 - [x] This is a complete item
 - [ ] This is an incomplete item
 
-:sparkles: :camel: :boom: :+1: :-1: &copy;  
-4 &lt; 5  
+:sparkles: :camel: :boom: :+1: :-1: :shower: [all emo-icon](http://emoji.codes/)
+
+&copy; 4 &lt; 5  
 
 # Table
 <!-- define align by ':' -->
