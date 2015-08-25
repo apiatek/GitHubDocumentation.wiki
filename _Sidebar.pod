@@ -1,1 +1,1 @@
-Text
+=head1 Text
