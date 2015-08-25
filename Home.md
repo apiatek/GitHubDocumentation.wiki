@@ -30,7 +30,7 @@ Here's a footnote [^1]
 
 [^1]: "Styles can be mixed"  
 
-Толпой \-- a Russian word.  
+Толпой - a Russian word.  
 **text**  
 _text_ *text*  
 ~~text~~  
@@ -38,7 +38,13 @@ _text_ *text*
 it``s` text  
 <ins>Inserted paragraph.</ins>  
 > Text in block
- 
+
+- [x] This is a complete item
+- [ ] This is an incomplete item
+
+:sparkles: :camel: :boom: :+1: :-1: &copy;  
+4 &lt; 5  
+
 # Table
 <!-- define align by ':' -->
 First Header  | Second Header | 3-rd Header
@@ -50,7 +56,7 @@ Cell  | Cell  | Cell
 
 # Math  
  
-$\[P(E)   = {n \choose k} p^k (1-p)^{ n-k} \]$
+$\[P(E)~~=~~{n \choose k}~~p^k~~(1-p)^{n-k} \]$
 
 # Code
 ```vb
@@ -67,6 +73,12 @@ $\[P(E)   = {n \choose k} p^k (1-p)^{ n-k} \]$
     return true;
   }
 ~~~~
+
+    function fancyAlert(arg) {
+      if(arg) {
+        $.facebox({div:'#foo'})
+      }
+    }
 
 # List
 - list * - +
