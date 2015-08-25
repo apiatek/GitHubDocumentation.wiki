@@ -4,6 +4,7 @@
 [HTML](#html)  
 [Text_style](#text_style)  
 [Table](#table)  
+[Math](#math)  
 [Code](#code)  
 [List](#List)  
 
@@ -43,8 +44,11 @@ Cell  | Cell  | Cell
 Cell  | Cell  | Cell
 Cell  | Cell  | Cell
 
-# Code
+# Math
+$-m \pm \sqrt{a^2 - b^2} \ over 2a$  
+$y = x^2 \hbox{ when $x > 2$}$  
 
+# Code
 ```vb
   ' it is a code in vb
   public function foo() as boolean
