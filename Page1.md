@@ -1,5 +1,6 @@
 # ![](http://www.picturagraphics.com/images/51378/Green_Header_990px.jpg) Edit something
 
+[Error](#error)  
 It is a page about editing something in the Application.  
 
 Add | Delete | Change
@@ -23,4 +24,8 @@ Item 3 | Item 3 | Item 3
   </tr>
 </table> 
     </div>
+# Error
+
+> Error text  
+
 This is <span style="color: red">written i red span </span>.
